@@ -1,0 +1,1471 @@
+{
+  "collection_metadata": {
+    "name": "Management Practice Insights (MPI) Knowledge Preservation Repository",
+    "purpose": "Permanent institutional memory and machine-readable data store replacing the original PDF collection.",
+    "version": "1.1",
+    "date_updated": "2026-06-07",
+    "total_articles": 5,
+    "publisher": "SPJIMR",
+    "enrichment": "Added deeper propositions, concept-to-concept relationships, doctoral research designs, and cross-article syntheses."
+  },
+  "article_registry": [
+    {
+      "Article_ID": "MPI-001",
+      "Title": "Design Capability: How to Integrate It for Competitive Advantage",
+      "Authors": "Bindu Kulkarni, Renuka Kamath",
+      "Affiliations": "S.P. Jain Institute of Management and Research (SPJIMR)",
+      "Year": 2023,
+      "DOI": "10.59571/mpi.v1i2.2",
+      "Volume": 1,
+      "Issue": 2,
+      "Keywords": [
+        "Design Thinking",
+        "Dynamic Capability",
+        "Design Integration",
+        "Strategic Orientation",
+        "Organizational Culture"
+      ],
+      "Themes": [
+        "Wise Innovation",
+        "Capability Development",
+        "Organizational Transformation"
+      ],
+      "Research_Domain": "Strategic Management",
+      "Executive_Summary": "Embedding Design Thinking as an innate organizational capability yields far greater competitive advantage than temporary consultant-led projects. The authors outline an eight-element model for design integration starting with leadership commitment and progressing through HR, deployment, activities, results, capitalization, expertise, and diffusion.",
+      "Why_It_Matters": "Provides a phased roadmap for managers to transition from isolated design interventions to deep, cross-functional design integration, building a sustainable design culture.",
+      "Related_Articles": [
+        "MPI-004"
+      ],
+      "Retrieval_Keywords": [
+        "Design Thinking",
+        "Design Capability",
+        "Design Integration",
+        "PepsiCo",
+        "Samsung"
+      ]
+    },
+    {
+      "Article_ID": "MPI-002",
+      "Title": "Algorithm In The Office: Balancing Automation And Employee Growth",
+      "Authors": "Saurabh Mehta",
+      "Affiliations": "S.P. Jain Institute of Management and Research (SPJIMR)",
+      "Year": 2026,
+      "DOI": "10.59571/mpi.v4i1.8",
+      "Volume": 4,
+      "Issue": 1,
+      "Keywords": [
+        "Algorithmic Technologies",
+        "Artificial Intelligence",
+        "HRM",
+        "Productivity Paranoia",
+        "NYC Local Law 144",
+        "Amazon Bias"
+      ],
+      "Themes": [
+        "Responsible Innovation",
+        "Algorithmic Workplaces",
+        "Human-Centric Tech"
+      ],
+      "Research_Domain": "Human Resource Management",
+      "Executive_Summary": "Managers face a paradox where tech fails to add value in talent retention and productivity. This article proposes a three-lens framework (Tool View, Proxy View, and Ensemble View) to guide responsible technology integration, balancing efficiency with employee trust and socio-legal compliance.",
+      "Why_It_Matters": "Equips managers with a diagnostic framework to look beyond efficiency metrics (ROI) and integrate AI into HR workflows ethically and legally.",
+      "Related_Articles": [
+        "MPI-005"
+      ],
+      "Retrieval_Keywords": [
+        "AI HR automation",
+        "algorithmic management",
+        "productivity paranoia",
+        "bias audit",
+        "NYC Local Law 144"
+      ]
+    },
+    {
+      "Article_ID": "MPI-003",
+      "Title": "Innovation For Grand Challenges: The Critical Role Of An Ecosystem Leader",
+      "Authors": "Vidyut Lata Dhir, Archita Wagle",
+      "Affiliations": "S.P. Jain Institute of Management and Research (SPJIMR)",
+      "Year": 2026,
+      "DOI": "10.59571/mpi.v4i1.6",
+      "Volume": 4,
+      "Issue": 1,
+      "Keywords": [
+        "Innovation Ecosystems",
+        "Open Innovation",
+        "Grand Challenges",
+        "Absolute Uncertainty",
+        "Frugal Engineering",
+        "SCTI Heart Valve"
+      ],
+      "Themes": [
+        "Responsible Innovation",
+        "Ecosystem Co-creation",
+        "Frugal Engineering"
+      ],
+      "Research_Domain": "Technology and Operations Management",
+      "Executive_Summary": "Breakthrough innovations targeting grand challenges under absolute uncertainty and resource constraints require the co-creation of innovation ecosystems. Grounded in research by Sahasranamam, Soundararajan, and Chatterjee, this article outlines a three-phase, ten-process governance roadmap.",
+      "Why_It_Matters": "Provides ecosystem leaders with a comprehensive governance framework to coordinate multi-stakeholder networks, utilize local frugal substitutes, and bridge institutional voids to scale innovations.",
+      "Related_Articles": [
+        "MPI-001",
+        "MPI-005"
+      ],
+      "Retrieval_Keywords": [
+        "innovation ecosystem",
+        "absolute uncertainty",
+        "grand challenge",
+        "low-cost heart valve",
+        "frugal experimentation"
+      ]
+    },
+    {
+      "Article_ID": "MPI-004",
+      "Title": "Innovation Or Control? IT Development Using Agile Techniques",
+      "Authors": "Jyoti Jagasia, Rhea Bhutala",
+      "Affiliations": "S.P. Jain Institute of Management & Research (SPJIMR)",
+      "Year": 2025,
+      "DOI": "10.59571/mpi.v3i2.4",
+      "Volume": 3,
+      "Issue": 2,
+      "Keywords": [
+        "Agile Techniques",
+        "ISD",
+        "Control Ambidexterity",
+        "Project Management Styles",
+        "Landscaper",
+        "Buddy",
+        "Detective",
+        "Commander"
+      ],
+      "Themes": [
+        "Operational Excellence",
+        "Balancing Innovation and Control",
+        "Agile Project Management"
+      ],
+      "Research_Domain": "Information Systems Management",
+      "Executive_Summary": "Although 35% of IT projects globally use agile, only 31% succeed. This high failure rate is driven by rigid management styles clashing with agile flexibility. Based on research by Virag, Bernroider, and Remus on control ambidexterity, this article introduces four project management styles: Landscaper, Buddy, Detective, and Commander.",
+      "Why_It_Matters": "Introduces the concept of control ambidexterity and a 2x2 grid that helps IT program managers balance autonomy and control dynamically, preventing project failure and 'bridges to nowhere.'",
+      "Related_Articles": [
+        "MPI-001"
+      ],
+      "Retrieval_Keywords": [
+        "control ambidexterity",
+        "agile project management styles",
+        "Scrum",
+        "Kanban",
+        "Nokia failure"
+      ]
+    },
+    {
+      "Article_ID": "MPI-005",
+      "Title": "When Design Shapes Access: Making Digital Marketplaces More Inclusive",
+      "Authors": "Dhruven Zala",
+      "Affiliations": "S.P. Jain Institute of Management and Research (SPJIMR)",
+      "Year": 2026,
+      "DOI": "10.59571/mpi.v4i1.5",
+      "Volume": 4,
+      "Issue": 1,
+      "Keywords": [
+        "Digital Marketplaces",
+        "Microentrepreneurship",
+        "Inclusivity",
+        "Racial Discrimination",
+        "Algorithmic Bias",
+        "FairRec",
+        "Airbnb Plus"
+      ],
+      "Themes": [
+        "Responsible Innovation",
+        "Marketplace Design",
+        "Social Equity",
+        "Algorithmic Bias Mitigation"
+      ],
+      "Research_Domain": "Information Systems Management",
+      "Executive_Summary": "Platform design choices (rankings, badges, search filters) often amplify disadvantages for minority hosts. Evaluating five design solutions, this article highlights how badges can reduce bias (e.g., Airbnb Superhost boosting Black host bookings by 17%), but warns that premium certifications (e.g., Airbnb Plus) can act as capital-intensive quality gates that exclude smaller, rural sellers.",
+      "Why_It_Matters": "Provides platform operators and policymakers with a structured evaluation of design interventions to mitigate algorithmic discrimination, ensuring marketplace inclusivity is managed as a core business strategy.",
+      "Related_Articles": [
+        "MPI-002"
+      ],
+      "Retrieval_Keywords": [
+        "digital marketplaces",
+        "platform inclusivity",
+        "racial discrimination",
+        "Superhost certification",
+        "Airbnb Plus",
+        "FairRec"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "Name": "Design Thinking as a Dynamic Capability",
+      "Definition": "A systemic, customer-focused, intuitive problem-solving approach that enables organizations to respond to rapidly changing environments and renew strategic assets. It moves beyond project interventions to become an innate, self-regenerative organizational practice.",
+      "Originating_Articles": [
+        "MPI-001"
+      ],
+      "Related_Concepts": [
+        "Regenerative Capability",
+        "Strategic Orientation",
+        "Control Ambidexterity"
+      ],
+      "Examples": [
+        "PepsiCo hiring Mauro Porcini to change company culture; Samsung redesigning TVs as visually stunning furniture."
+      ],
+      "Cases": [
+        "PepsiCo",
+        "Samsung",
+        "McKinsey"
+      ],
+      "Boundary_Conditions": "Requires unwavering top-management commitment and a culture that accepts failure. Heavy reliance on short-term monetary metrics can stifle this capability.",
+      "Practical_Implications": "Distribute design specialists across cross-functional project teams and build internal repositories (e.g., McKinsey's PDNet) to diffuse learnings.",
+      "Teaching_Implications": "Focus on the transition from 'experiment' to 'capability.' Emphasize that non-designers (e.g., accountants) can act as design catalysts.",
+      "Concept_to_Concept_Relationships": [
+        {
+          "Target": "CON-CONTROL-AMB",
+          "Relationship": "ENHANCES",
+          "Rationale": "Creative design activities cultivate cognitive flexibility and style-switching capabilities."
+        }
+      ]
+    },
+    {
+      "Name": "Tool View of Technology",
+      "Definition": "A narrow perspective that views technology as a neutral instrument evaluated solely by its functional efficiency, automation capability, and financial Return on Investment (ROI).",
+      "Originating_Articles": [
+        "MPI-002",
+        "MPI-004",
+        "MPI-005"
+      ],
+      "Related_Concepts": [
+        "Proxy View",
+        "Ensemble View",
+        "Productivity Paranoia",
+        "Statistical Discrimination"
+      ],
+      "Examples": [
+        "Automating routine HR tasks like payroll; screening resumes purely by algorithms."
+      ],
+      "Cases": [
+        "IBM AI HR Automation",
+        "Amazon AI Recruiting Tool Failure"
+      ],
+      "Boundary_Conditions": "Effective for low-stakes, routine, transaction-heavy processes. Highly risky when applied to high-stakes human decisions.",
+      "Practical_Implications": "Organizations using this view must check for biased training data and lack of transparency.",
+      "Teaching_Implications": "Contrast with the Proxy and Ensemble views to show how tool-centric implementations create employee backlash.",
+      "Concept_to_Concept_Relationships": [
+        {
+          "Target": "CON-PROD-PARANOIA",
+          "Relationship": "TRIGGERS",
+          "Rationale": "Efficiency-centric tech views drive managers to deploy keystroke logging software."
+        },
+        {
+          "Target": "CON-STAT-DISCRIM",
+          "Relationship": "AMPLIFIES",
+          "Rationale": "Optimizing for popularity/engagement without equity bounds amplifies marketplace bias."
+        }
+      ]
+    },
+    {
+      "Name": "Proxy View of Technology",
+      "Definition": "A human-centric perspective that views technology as an agent representing management's underlying intentions, heavily influencing employee trust, morale, reactions, and performance.",
+      "Originating_Articles": [
+        "MPI-002"
+      ],
+      "Related_Concepts": [
+        "Tool View",
+        "Ensemble View",
+        "Productivity Paranoia",
+        "Control Ambidexterity"
+      ],
+      "Examples": [
+        "Implementing employee monitoring software, which workers interpret as a sign of distrust."
+      ],
+      "Cases": [
+        "Amazon AI Recruiting Tool Failure"
+      ],
+      "Boundary_Conditions": "Activates whenever technology directly monitors, evaluates, or impacts employee work structures, careers, or well-being.",
+      "Practical_Implications": "Co-design monitoring or evaluation systems with employees and communicate the purpose transparently to build trust.",
+      "Teaching_Implications": "Discuss the psychological contract between employees and algorithms.",
+      "Concept_to_Concept_Relationships": [
+        {
+          "Target": "CON-CONTROL-AMB",
+          "Relationship": "INFLUENCES",
+          "Rationale": "Employee trust perceptions dictate whether a Buddy style will succeed or if metrics generate resistance."
+        }
+      ]
+    },
+    {
+      "Name": "Ensemble View of Technology",
+      "Definition": "A strategic perspective that views technology as embedded within a complex, co-evolving web of social norms, ethical values, legal frameworks, and regulatory requirements.",
+      "Originating_Articles": [
+        "MPI-002",
+        "MPI-003"
+      ],
+      "Related_Concepts": [
+        "Tool View",
+        "Proxy View",
+        "Human Sustainability",
+        "Innovation Ecosystems"
+      ],
+      "Examples": [
+        "Conducting mandatory independent algorithmic bias audits to comply with local laws."
+      ],
+      "Cases": [
+        "NYC Local Law 144 AI Bias Auditing"
+      ],
+      "Boundary_Conditions": "Critical in regulated, public-facing, or legally sensitive contexts where automated decisions impact human equity.",
+      "Practical_Implications": "Companies must invest in third-party audits, specialized legal counsel, and align tech with public organizational values.",
+      "Teaching_Implications": "Walk students through the legal liability and public relations damage of ignoring regulatory and societal norms.",
+      "Concept_to_Concept_Relationships": [
+        {
+          "Target": "CON-ECOSYSTEM",
+          "Relationship": "SHAPES",
+          "Rationale": "Social-regulatory compliance outlines societal boundaries for multi-stakeholder collaboration."
+        }
+      ]
+    },
+    {
+      "Name": "Productivity Paranoia vs. Productivity Theater",
+      "Definition": "Productivity Paranoia is the managerial fear of a loss of productivity they cannot see (especially in remote setups), leading them to deploy surveillance tools. Productivity Theater is the employee response, consisting of endless meetings and visible busywork to signal activity, which crushes morale and authentic engagement.",
+      "Originating_Articles": [
+        "MPI-002"
+      ],
+      "Related_Concepts": [
+        "Proxy View of Technology",
+        "Trust"
+      ],
+      "Examples": [
+        "Tracking mouse movements, resulting in employees using mouse jigglers."
+      ],
+      "Cases": [
+        "Remote Monitoring Cases"
+      ],
+      "Boundary_Conditions": "Occurs when managers substitute algorithmic monitoring for outcome-based trust.",
+      "Practical_Implications": "Shift from monitoring keystrokes to tracking clear outcomes and fostering two-way communication.",
+      "Teaching_Implications": "Have students debate the balance between monitoring and autonomy.",
+      "Concept_to_Concept_Relationships": [
+        {
+          "Target": "CON-PROD-THEATER",
+          "Relationship": "CREATES",
+          "Rationale": "Monitoring drives employees to perform busywork as a behavioral coping mechanism."
+        }
+      ]
+    },
+    {
+      "Name": "Frugal Experimentation",
+      "Definition": "The practice of developing and testing innovations under resource constraints by adapting solutions to locally available, low-cost substitute materials, equipment, and processes without compromising safety or quality.",
+      "Originating_Articles": [
+        "MPI-003"
+      ],
+      "Related_Concepts": [
+        "Innovation Ecosystems",
+        "Quality Gate Risks"
+      ],
+      "Examples": [
+        "Replacing expensive CNC machines with a combination of copper electrodes and a pantograph milling machine for heart valve housing."
+      ],
+      "Cases": [
+        "Sree Chitra Tirunal Institute Low-Cost Heart Valve"
+      ],
+      "Boundary_Conditions": "Highly applicable in resource-poor environments or emerging markets. Requires robust technical and ethical advisory oversight to maintain safety standards.",
+      "Practical_Implications": "Look for local substitutes and repurpose existing industrial equipment for novel applications.",
+      "Teaching_Implications": "Challenge students to redesign high-tech products using locally available resources.",
+      "Concept_to_Concept_Relationships": [
+        {
+          "Target": "CON-QUALITY-GATE",
+          "Relationship": "MITIGATES",
+          "Rationale": "Frugal processes allow resource-constrained sellers to clear quality certification gates."
+        }
+      ]
+    },
+    {
+      "Name": "The Quality Gate/Certification Risk",
+      "Definition": "The unintended negative consequence of premium platform certifications which, by demanding costly upgrades or logistics compliance, exclude smaller, rural, or underrepresented sellers, acting as an exclusionary gate rather than an inclusive signal.",
+      "Originating_Articles": [
+        "MPI-005"
+      ],
+      "Related_Concepts": [
+        "Quality Signals",
+        "Marketplace Equity",
+        "Frugal Experimentation",
+        "Statistical Discrimination"
+      ],
+      "Examples": [
+        "Airbnb Plus requiring physical inspections; Amazon's FBA badge requiring specific logistics systems."
+      ],
+      "Cases": [
+        "Airbnb Platform Design Options"
+      ],
+      "Boundary_Conditions": "Occurs when certification criteria are opaque, expensive, or require high capital investment.",
+      "Practical_Implications": "Platforms should subsidize certification costs for marginalized groups and balance certified exposure with default visibility.",
+      "Teaching_Implications": "Highlight the tradeoff between platform revenue (premium badges) and ecosystem diversity.",
+      "Concept_to_Concept_Relationships": [
+        {
+          "Target": "CON-STAT-DISCRIM",
+          "Relationship": "EXCLUDES",
+          "Rationale": "Opaque/expensive certifications systematically push out marginalized providers."
+        }
+      ]
+    }
+  ],
+  "frameworks": [
+    {
+      "Name": "Eight-Element Design Integration Model",
+      "Source_Article": "MPI-001 (Kulkarni & Kamath)",
+      "Purpose": "To guide organizations in transitioning Design Thinking from an opportunistic project experiment into a dynamic dynamic capability.",
+      "Components": [
+        "Strategic Orientation (Executive sponsorship & commitment)",
+        "Human Resources (Hiring, training, and distributing design specialists)",
+        "Deployment (Continuous or periodic deployment configurations)",
+        "Activities (Observation, problem framing, prototyping, experimentation)",
+        "Tangible Results (Metrics, operational and financial outcomes)",
+        "Capitalization (Documenting processes and tools in shared repositories)",
+        "Expertise (Internal coaching models and communities of practice)",
+        "Diffusion (Broad training and design forums for appreciation)"
+      ],
+      "Logic": "Phased capability building. Starts with strategic orientation and HR, builds activities and deployment, and sustains capability via capitalization, expertise, and diffusion.",
+      "Usage_Guidance": "Follow a phased approach. Begin with executive leadership and HR allocation. Avoid relying purely on short-term monetary metrics early on.",
+      "Limitations": "High initial investment; cultural resistance from traditional functional silos.",
+      "Example_Applications": [
+        "Pepsico scaling design under Indra Nooyi",
+        "Samsung TV design capabilities."
+      ],
+      "Related_Frameworks": [
+        "Agile Control Ambidexterity"
+      ]
+    },
+    {
+      "Name": "Three-Lens Responsible Tech Integration Framework",
+      "Source_Article": "MPI-002 (Mehta)",
+      "Purpose": "To evaluate and guide the implementation of algorithmic technologies in high-stakes HR processes, balancing automation efficiency with ethical and human-centric responsibilities.",
+      "Components": [
+        "Tool Lens (Functional efficiency, processing speed, ROI)",
+        "Proxy Lens (Employee perceptions, reactions, trust, management intentions)",
+        "Ensemble Lens (Societal bias, ethical standards, legal compliance)"
+      ],
+      "Logic": "Successful technology implementation requires alignment across all three lenses; ignoring the Proxy or Ensemble lens leads to failure.",
+      "Usage_Guidance": "Use as a diagnostic tool before deploying new automated tools. Answer core questions: ROI (Tool), Trust (Proxy), and Bias/Compliance (Ensemble).",
+      "Limitations": "Can increase implementation costs (third-party bias audits, legal counsel) and slow rollout.",
+      "Example_Applications": [
+        "Evaluating NYC Local Law 144 compliance",
+        "Analyzing Amazon's recruiting tool failure."
+      ],
+      "Related_Frameworks": [
+        "Platform Design Inclusivity Solution Matrix"
+      ]
+    },
+    {
+      "Name": "Three-Phase Ten-Process Ecosystem Orchestration Roadmap",
+      "Source_Article": "MPI-003 (Dhir & Wagle)",
+      "Purpose": "To create and orchestrate an innovation ecosystem for cost-effective, breakthrough innovation under absolute uncertainty and resource constraints.",
+      "Components": [
+        "Phase I: Ecosystem Setup (Ideation) - (1) Establishing Scope & Boundaries, (2) Defining Roles for Subgroups, (3) Integrating across Disciplines",
+        "Phase II: Ecosystem Modelling (Experimentation) - (4) Active Experimentation space, (5) Frugal Experimentation, (6) Learning spaces, (7) Governance for experimental spaces",
+        "Phase III: Ecosystem Expansion (Translation) - (8) Legitimising across boundaries, (9) Bridging boundaries, (10) Scaling up across boundaries"
+      ],
+      "Logic": "Ecosystem leaders coordinate governance phases to synchronize with general innovation phases (ideation, experimentation, scaling).",
+      "Usage_Guidance": "Orchestrate volunteers, build frugal local substitutes, and establish strict ethical/advisory committees to build credibility.",
+      "Limitations": "Requires long durations (decades) and high collaborative trust.",
+      "Example_Applications": [
+        "Sree Chitra heart valve development in India",
+        "Israeli clean water tech ecosystem."
+      ],
+      "Related_Frameworks": [
+        "Eight-Element Design Integration Model"
+      ]
+    },
+    {
+      "Name": "Agile Control Ambidexterity 2x2 Grid",
+      "Source_Article": "MPI-004 (Jagasia & Bhutala)",
+      "Purpose": "To guide project managers in balancing management control and team autonomy in agile ISD projects.",
+      "Components": [
+        "Landscaper Style (Low Control, High Autonomy) - removing roadblocks for exploration",
+        "Buddy Style (High Control/Collaboration, High Autonomy) - peer-based coaching in squads",
+        "Detective Style (High Control/Metrics, High/Medium Autonomy) - quantitative dashboard monitoring",
+        "Commander Style (High Control, Low Autonomy) - hierarchical control for precision/compliance"
+      ],
+      "Logic": "Managers must dynamically select and switch between styles based on the project's risk and innovation requirements.",
+      "Usage_Guidance": "Use Landscaper/Buddy for exploration and Commander/Detective for launch and compliance.",
+      "Limitations": "Requires highly skilled managers capable of cognitive switching.",
+      "Example_Applications": [
+        "ING banking transformation",
+        "Spotify squad model",
+        "Nokia mobile hardware control."
+      ],
+      "Related_Frameworks": [
+        "Three-Lens Responsible Tech Integration Framework"
+      ]
+    },
+    {
+      "Name": "Platform Design Inclusivity Solution Matrix",
+      "Source_Article": "MPI-005 (Zala)",
+      "Purpose": "To evaluate platform design interventions to reduce discrimination and support minority microentrepreneurs.",
+      "Components": [
+        "Quality Signals & Badges (e.g. Airbnb Superhost, FBA badges)",
+        "Algorithmic Tools & Audits (e.g. FairRec fairness audits)",
+        "Same-Group Endorsements (e.g. in-group signals to reduce search bias)",
+        "Partnerships & Capacity Building (e.g. Black Business Accelerator, MSME schemes)",
+        "Transparency & Public Reporting (e.g. Fairwork India Ratings)"
+      ],
+      "Logic": "Apply a mixed-solution approach. Combine quality badges with capacity building and algorithmic rebalancing to avoid certification bottlenecks.",
+      "Usage_Guidance": "Treat marketplace fairness as a core performance metric. Monitor equity indicators with same rigour as revenue.",
+      "Limitations": "Hard to scale; platform commercial interests often clash with equity goals.",
+      "Example_Applications": [
+        "Airbnb guest-host bias mitigation",
+        "Amazon BBA program."
+      ],
+      "Related_Frameworks": [
+        "Three-Lens Responsible Tech Integration Framework"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "Proposition_Statement": "Substantial strategic value is unlocked only when Design Thinking is integrated as an organizational dynamic capability rather than deployed as an ad-hoc project tool.",
+      "Supporting_Articles": [
+        "MPI-001"
+      ],
+      "Supporting_Evidence": "Publicly traded companies committed to design as strategy showed a 211% stock index return over the S&P 500 (DMI 2015). PepsiCo generated $200M in Kickstart revenue in 2 years.",
+      "Boundary_Conditions": "Requires executive commitment (minimum 3 years), resource scale to build design networks, and an organizational culture that absorbs failure.",
+      "Counterarguments": "Ad-hoc external consultants are cheaper for stable, low-velocity industries, avoiding organizational overhead locks.",
+      "Practical_Implications": "Invest in internal CDOs (evangelists), establish capitalization networks (repositories), and bypass short-term project-level ROI requirements early on.",
+      "Teaching_Implications": "Teach design thinking as a dynamic strategic system rather than just post-it notes and visual styling.",
+      "Research_Implications": "Compare performance between firms using centralized design centers vs distributed dynamic network configurations.",
+      "Sub_Propositions": [
+        "Prop 1.1: Organizations must build design capability progressively through structured strategic, operational, and capitalization stages.",
+        "Prop 1.2: The speed of capability renewal depends on formal capitalization repositories (like McKinsey's PDNet) preventing knowledge depreciation."
+      ]
+    },
+    {
+      "Proposition_Statement": "Algorithmic technology integration in organizations fails to deliver strategic value unless leaders evaluate it through three concurrent lenses: functional efficiency (Tool), employee trust (Proxy), and social-regulatory ethics (Ensemble).",
+      "Supporting_Articles": [
+        "MPI-002"
+      ],
+      "Supporting_Evidence": "Gartner survey showing only 24% of HR leaders maximize value; Amazon's failed recruitment tool; IBM's AI HR replacement outcomes (94% routine tasks automated).",
+      "Boundary_Conditions": "Most critical in high-stakes human systems (hiring, performance, promotion) affecting careers and well-being.",
+      "Counterarguments": "Low-stakes transactional automation (e.g. data entry) does not require proxy or ensemble lenses and is best optimized purely for ROI.",
+      "Practical_Implications": "Conduct independent audits, establish human-in-the-loop guidelines, and co-design monitoring tools to prevent productivity paranoia.",
+      "Teaching_Implications": "Roleplay board meetings representing Tool, Proxy, and Ensemble viewpoints to highlight socio-technical friction.",
+      "Research_Implications": "Measure the long-term impact of algorithmic transparency and auditing on employee retention and morale.",
+      "Sub_Propositions": [
+        "Prop 2.1: Automated monitoring deployed without employee transparency (Proxy lens) reduces performance by inducing productivity paranoia.",
+        "Prop 2.2: AI tools implementing high-stakes decisions without bias audits (Ensemble lens) generate severe legal liabilities."
+      ]
+    },
+    {
+      "Proposition_Statement": "Ecosystem-driven breakthrough innovations targeting grand challenges succeed only when the technical innovation phases are synchronized with a dual-layer governance structure.",
+      "Supporting_Articles": [
+        "MPI-003"
+      ],
+      "Supporting_Evidence": "SCTI's low-cost heart valve (200,000+ implants, USD 265 cost) vs. Masdar City eco-city project failure.",
+      "Boundary_Conditions": "Essential in emerging economies characterized by absolute institutional voids and resource constraints.",
+      "Counterarguments": "Centralized corporate control can innovate faster when capital is abundant.",
+      "Practical_Implications": "Ecosystem leaders must act as facilitators, defining clear subgroup boundaries and building frugal local pathways.",
+      "Teaching_Implications": "Analyze failure of Masdar City to teach dangers of conflict of interest in leadership.",
+      "Research_Implications": "Explore how digital platforms can act as virtual ecosystem leaders.",
+      "Sub_Propositions": [
+        "Prop 3.1: Ecosystems led by actors with commercial conflicts of interest fail to align subgroups, leading to stagnation.",
+        "Prop 3.2: Under resource constraints, scaling depends on replacing expensive technologies with local frugal substitutes."
+      ]
+    },
+    {
+      "Proposition_Statement": "IT project success using agile techniques depends on the project manager's ability to achieve 'control ambidexterity'\u2014dynamically shifting management styles based on risk and innovation.",
+      "Supporting_Articles": [
+        "MPI-004"
+      ],
+      "Supporting_Evidence": "Agile failure rates (only 31% success globally); Nokia's downfall due to Commander style over-reliance; Spotify/ING success.",
+      "Boundary_Conditions": "Most relevant in high-velocity, digitally transforming industries.",
+      "Counterarguments": "Compliance-driven industries (aerospace) are better served by a consistent Commander style.",
+      "Practical_Implications": "Train IT project managers to switch between Landscaper, Buddy, Detective, and Commander styles.",
+      "Teaching_Implications": "Map cases (Nokia, Spotify, Amazon) onto the 2x2 grid to show style fit.",
+      "Research_Implications": "Develop quantitative scales to measure control ambidexterity in software teams.",
+      "Sub_Propositions": [
+        "Prop 4.1: Radical software innovations are choked by Commander controls and require autonomous Landscaper/Buddy styles.",
+        "Prop 4.2: High-stakes, compliance-driven IT projects require strict Commander or Detective monitoring to prevent errors."
+      ]
+    },
+    {
+      "Proposition_Statement": "Seemingly objective platform design features (rankings, badges, search filters) are not neutral and will worsen inequality unless platforms proactively implement equity-focused design choices.",
+      "Supporting_Articles": [
+        "MPI-005"
+      ],
+      "Supporting_Evidence": "Airbnb Superhost (+17% Black bookings vs +7% non-Black); Asian host reservation drops (20% during pandemic); Airbnb Plus neighbor drop (1.4-1.9%).",
+      "Boundary_Conditions": "Prevalent in digital marketplaces with highly diverse, peer-to-peer transaction structures.",
+      "Counterarguments": "Standardizing purely commercial search optimization is sufficient for platform efficiency.",
+      "Practical_Implications": "Adjust recommenders to prevent popularity loops, make inclusivity features default, and monitor diversity metrics.",
+      "Teaching_Implications": "Discuss commercial and ethical responsibilities of digital marketplace operators.",
+      "Research_Implications": "Model the long-term competitive dynamics of inclusive vs. engagement-optimized marketplaces.",
+      "Sub_Propositions": [
+        "Prop 5.1: Marketplace quality badges act as demand-redistribution tools, depressing bookings for non-certified neighbors.",
+        "Prop 5.2: Optional capacity building is captured by well-capitalized providers, requiring default algorithmic exposure rebalancing."
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "Name": "Socio-Technical Alignment Theory",
+      "Description": "Organizational and platform technologies are never neutral tools. Their success depends on aligning functional efficiency (Tool) with human perceptions, trust (Proxy), and wider socio-legal regulatory structures (Ensemble).",
+      "Source_Articles": [
+        "MPI-002",
+        "MPI-005"
+      ]
+    },
+    {
+      "Name": "Frugal Ecosystem Governance Theory",
+      "Description": "Orchestrating breakthrough innovations under resource constraints requires local substitute materials, active learning spaces, and advisory governance to bridge institutional voids and build legitimacy.",
+      "Source_Articles": [
+        "MPI-003"
+      ]
+    }
+  ],
+  "cross_article_syntheses": [
+    {
+      "Name": "The Trust-Autonomy Paradox",
+      "Description": "Design thinking activities and agile sprints require psychologically safe, high-autonomy spaces (Landscaper/Buddy styles). When productivity paranoia strikes, managers deploy surveillance software (Tool View). Employees perceive this as distrust (Proxy View), reacting with productivity theater. This theater consumes cognitive bandwidth, choking design capability. Dynamic style-switching requires integrating Proxy/Ensemble filters to keep metrics supportive.",
+      "Linked_Articles": [
+        "MPI-001",
+        "MPI-002",
+        "MPI-004"
+      ]
+    },
+    {
+      "Name": "Algorithmic Equity (Marketplace vs. Internal HR)",
+      "Description": "Amazon's HR screening AI failed due to historical training bias. Similarly, peer-to-peer marketplaces create statistical discrimination against minority sellers. We integrate these findings into a unified Responsible Algorithmic Management (RAM) framework requiring all allocative algorithms to pass Tool (accuracy), Proxy (trust/fairness), and Ensemble (audits/NYC Law 144) evaluations.",
+      "Linked_Articles": [
+        "MPI-002",
+        "MPI-005"
+      ]
+    },
+    {
+      "Name": "Frugal Ecosystems as Dynamic Capabilities",
+      "Description": "The Three-Phase Ecosystem Roadmap directly maps onto the Eight-Element Design capability model. Ecosystem Setup requires Strategic Orientation and HR distribution; Ecosystem Modelling maps to Activities (prototyping) and Governance; Ecosystem Expansion aligns with Capitalization (global scaling). Firms must expand internal design registries to encompass external frugal supply networks to bridge institutional voids.",
+      "Linked_Articles": [
+        "MPI-001",
+        "MPI-003"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "Case_Name": "PepsiCo Design Integration",
+      "Source_Article": "MPI-001",
+      "Context": "Global food and beverage giant seeking strategic growth.",
+      "Challenge": "Transitioning from ad-hoc product design to using design as a core cultural and strategic growth engine.",
+      "Actions": "CEO Indra Nooyi hired Mauro Porcini. Porcini established a roadmap focused on 'designing culture.' Scaled design team to 300 creative professionals across 40 brands.",
+      "Outcomes": "Generated 'hero' products like Mountain Dew Kickstart ($200M revenue in 2 years).",
+      "Lessons_Learned": "Successful design capability requires top management sponsorship and dedicated design resources distributed across brand teams.",
+      "Related_Concepts": [
+        "Design Thinking as a Dynamic Capability",
+        "Strategic Orientation"
+      ],
+      "Related_Frameworks": [
+        "Eight-Element Design Integration Model"
+      ]
+    },
+    {
+      "Case_Name": "Samsung TV Design Transformation",
+      "Source_Article": "MPI-001",
+      "Context": "Electronics giant transitioning to a premium global brand.",
+      "Challenge": "Differentiating products in highly commoditized markets (like TVs).",
+      "Actions": "Began design training in 1997. In 2003, TV design team used ethnographic research showing TVs are off most of the time. Reframed TV as visually stunning furniture, moving speakers to the bottom, and tested in Europe first.",
+      "Outcomes": "Massive success in Europe, leading to global deployment and global TV market leadership.",
+      "Lessons_Learned": "Continuous training and willingness to run controversial market experiments are vital for design activities.",
+      "Related_Concepts": [
+        "Design Activities",
+        "Problem Framing"
+      ],
+      "Related_Frameworks": [
+        "Eight-Element Design Integration Model"
+      ]
+    },
+    {
+      "Case_Name": "Apple Design Failures and Successes",
+      "Source_Article": "MPI-001",
+      "Context": "Premium tech firm under co-founder Steve Jobs.",
+      "Challenge": "Designing intuitive, breakthrough computing and mobile devices.",
+      "Actions": "Focused on granular user experience details. Aligned teams with vision. Accepted product failures.",
+      "Outcomes": "Developed Mac/iPhone; suffered Newton tablet and Apple Maps failures.",
+      "Lessons_Learned": "Learning from failure is a core part of building design capability; setbacks are the cost of change.",
+      "Related_Concepts": [
+        "Strategic Orientation",
+        "Dynamic Capability"
+      ],
+      "Related_Frameworks": [
+        "Eight-Element Design Integration Model"
+      ]
+    },
+    {
+      "Case_Name": "Sree Chitra Tirunal Institute Low-Cost Heart Valve",
+      "Source_Article": "MPI-003",
+      "Context": "Healthcare sector in India during the 1970s, which lacked a biomedical devices industry.",
+      "Challenge": "Developing an affordable, high-quality artificial heart valve for low-income patients.",
+      "Actions": "Acted as ecosystem leader. Brought in scientists from aeronautics/textiles; sourced materials from aerospace labs; used frugal substitutes (copper electrodes and pantograph milling). Set up technical/ethical review boards.",
+      "Outcomes": "Developed valve costing USD 265 (vs. USD 504 import). Over 200,000 valves successfully implanted with survival rates comparable to imported devices.",
+      "Lessons_Learned": "Under absolute uncertainty and resource scarcity, ecosystem leaders must bridge diverse disciplines, use frugal substitutes, and establish advisory governance.",
+      "Related_Concepts": [
+        "Frugal Experimentation",
+        "Innovation Ecosystems"
+      ],
+      "Related_Frameworks": [
+        "Three-Phase Ten-Process Ecosystem Roadmap"
+      ]
+    },
+    {
+      "Case_Name": "Nokia Mobile Phones Hierarchical Commander Failure",
+      "Source_Article": "MPI-004",
+      "Context": "Global mobile communications leader in the late 1990s and early 2000s.",
+      "Challenge": "Transitioning from feature phones to software-driven smartphones.",
+      "Actions": "Maintained strict hierarchical Commander style that worked for early hardware launches. Suppressed developer imagination and delayed radical OS updates.",
+      "Outcomes": "Lost smartphone market share to iOS/Android, eventually forced to exit mobile phone market.",
+      "Lessons_Learned": "Over-reliance on a strict Commander style backfires when the market shifts from incremental execution to radical innovation.",
+      "Related_Concepts": [
+        "Control Ambidexterity",
+        "Commander Style"
+      ],
+      "Related_Frameworks": [
+        "Agile Control Ambidexterity 2x2 Grid"
+      ]
+    },
+    {
+      "Case_Name": "Airbnb Platform Design Options",
+      "Source_Article": "MPI-005",
+      "Context": "Peer-to-peer accommodation marketplace.",
+      "Challenge": "Mitigating racial and guest-driven discrimination against minority hosts.",
+      "Actions": "Implemented design features: (1) Superhost badges, (2) Instant Book (forgoing host screening), (3) Airbnb Plus certifications.",
+      "Outcomes": "Superhost increased Black host bookings by 17% (vs 7% non-Black). Instant Book raised bookings but caused review rating drops. Airbnb Plus raised bookings by 6.8% but depressed neighbors' bookings by 1.4-1.9%.",
+      "Lessons_Learned": "Marketplace design choices actively redistribute demand; badges build trust, but high-barrier certifications exclude small/rural hosts.",
+      "Related_Concepts": [
+        "Statistical Discrimination",
+        "Quality Gate Risks"
+      ],
+      "Related_Frameworks": [
+        "Platform Design Inclusivity Solution Matrix"
+      ]
+    }
+  ],
+  "decision_rules": {
+    "agile_style_rules": [
+      {
+        "Condition": "Project is high-risk or strictly regulated, and deliverables are short-term and urgent",
+        "Action": "Deploy COMMANDER style"
+      },
+      {
+        "Condition": "Project is high-risk or strictly regulated, and deliverables are long-term or ongoing",
+        "Action": "Deploy DETECTIVE style"
+      },
+      {
+        "Condition": "Project is focused on radical exploration or innovation, and risk is low",
+        "Action": "Deploy LANDSCAPER style"
+      },
+      {
+        "Condition": "Project requires cross-functional alignment and high team trust",
+        "Action": "Deploy BUDDY style"
+      }
+    ],
+    "platform_design_rules": [
+      {
+        "Problem": "Lack of buyer trust in minority sellers",
+        "Solution": "Deploy metric-based objective badges (e.g., Superhost) that are free to obtain."
+      },
+      {
+        "Problem": "Capital or digital literacy deficits among small/rural sellers",
+        "Solution": "Deploy capacity building partnerships and targeted financial support."
+      },
+      {
+        "Problem": "Systemic popularity loops in recommendation search results",
+        "Solution": "Deploy algorithmic rebalancing tools (e.g., FairRec) and run fairness audits."
+      },
+      {
+        "Problem": "Premium certifications excluding marginal sellers",
+        "Solution": "Subsidize inspection fees and monitor nearby non-certified seller drop."
+      }
+    ],
+    "diagnostic_questions": [
+      "What is the real business problem this technology solves? (Tool View)",
+      "How will employees perceive this tool, and how can we actively build trust? (Proxy View)",
+      "What is the worst-case scenario if the algorithm is biased or fails? (Ensemble View)",
+      "Do our historical training data sets reflect past inequalities or biases? (Ensemble View)",
+      "Is this monitoring system perceived as supportive performance data or invasive surveillance? (Proxy View)"
+    ],
+    "red_flags": [
+      {
+        "Name": "Productivity Paranoia",
+        "Signal": "Managers demanding keystroke tracking",
+        "Consequence": "Induces Productivity Theater and crushes authentic engagement."
+      },
+      {
+        "Name": "Bridges to Nowhere",
+        "Signal": "Agile teams working with high autonomy but zero strategic coordination",
+        "Consequence": "Produces expensive software innovations that add no business value."
+      },
+      {
+        "Name": "Opaque Quality Seals",
+        "Signal": "Premium certifications requiring expensive upgrades",
+        "Consequence": "Forces the exit of rural/micro-sellers and reduces overall diversity."
+      },
+      {
+        "Name": "Conflict-of-Interest Ecosystem Leadership",
+        "Signal": "Ecosystem coordinator's commercial interests conflict with tech development",
+        "Consequence": "Leads to coordination failure and project stagnation (e.g., Masdar City)."
+      }
+    ]
+  },
+  "teaching_assets": [
+    {
+      "Source_Article": "MPI-001",
+      "Teaching_Points": [
+        "Design Thinking is a dynamic capability, not an ad-hoc project tool.",
+        "Capability development must progress through a phased approach, starting with strategic orientation and HR.",
+        "Learning from failure is the cost of building a design-driven culture."
+      ],
+      "Discussion_Questions": [
+        "How can PepsiCo's model of 'designing culture' be applied to legacy manufacturing firms?",
+        "If a company is highly cost-sensitive, how should it invest in design capitalization processes?"
+      ],
+      "Student_Misconceptions": "Design Thinking is only for designers or product developers. (Reality: Intuit used accountants as coaches).",
+      "Experiential_Exercise": {
+        "Name": "The PepsiCo CDO Meeting",
+        "Duration_Minutes": 45,
+        "Format": "Roleplay (CEO Indra Nooyi, CDO Mauro Porcini, skeptical CFO)",
+        "Goal": "Debate scaling the CDO's 3-year design roadmap against strict cost/ROI objections."
+      }
+    },
+    {
+      "Source_Article": "MPI-002",
+      "Teaching_Points": [
+        "Technology adoption in HR is a socio-technical intervention, not a simple software upgrade.",
+        "Managers must balance the functional Tool view with the human-centric Proxy view and the socio-legal Ensemble view.",
+        "Algorithmic monitoring can backfire, inducing productivity paranoia."
+      ],
+      "Discussion_Questions": [
+        "Did Amazon fail to consider the Proxy or Ensemble view when launching its AI recruiting tool? What should they have done?",
+        "How does a remote worker's psychological contract change when keyboard logging is introduced?"
+      ],
+      "Student_Misconceptions": "Implementing AI in HR is a neutral way to improve objective hiring. (Reality: Historical training data contains biases).",
+      "Experiential_Exercise": {
+        "Name": "The Remote Surveillance Dilemma",
+        "Duration_Minutes": 45,
+        "Format": "Roleplay (HR Director, Engineer using jiggler, Legal Counsel)",
+        "Goal": "Negotiate a 'Responsible Monitoring Charter' balancing productivity, proxy trust, and Local Law 144 compliance."
+      }
+    }
+  ],
+  "research_opportunities": {
+    "open_questions": [
+      {
+        "Article_ID": "MPI-001",
+        "Question": "How do firms measure the financial ROI of design capabilities during early phases without stifling creativity?"
+      },
+      {
+        "Article_ID": "MPI-002",
+        "Question": "What design mechanisms can platforms use to rebuild employee trust after a period of intensive remote monitoring?"
+      },
+      {
+        "Article_ID": "MPI-003",
+        "Question": "How do ecosystem leaders sustain trust when transitioning from the non-profit modelling phase to commercial expansion?"
+      },
+      {
+        "Article_ID": "MPI-004",
+        "Question": "How do project managers cognitively manage the transition between highly autonomous (Landscaper) and highly controlled (Commander) management styles in real time?"
+      },
+      {
+        "Article_ID": "MPI-005",
+        "Question": "To what extent does algorithmic exposure rebalancing impact short-term platform transaction volume?"
+      }
+    ],
+    "emerging_themes": [
+      "The shift from firm-level capability to ecosystem orchestration.",
+      "The integration of ethical and fairness metrics directly into machine learning and platform design.",
+      "The dynamic balancing of control and autonomy in digital work structures."
+    ],
+    "high_potential_streams": [
+      "Algorithmic Governance & Human Sustainability (auditing tools balancing Tool, Proxy, Ensemble views).",
+      "Marketplace Equity & Platform Design (longitudinal impact of default inclusive design features on supplier retention).",
+      "Frugal Ecosystem Dynamics (role of open-source and digital technologies in lowering boundary bridging costs)."
+    ],
+    "doctoral_designs": [
+      {
+        "Research_Question": "How does the presence of algorithmic transparency modify the relationship between remote employee monitoring and job performance?",
+        "Methodology": "Lab Experiment + Field Survey",
+        "Variables": {
+          "Independent_Variable": "Monitoring Intensity (keystroke vs outcome)",
+          "Mediating_Variable": "Felt Trust (Proxy perception)",
+          "Moderating_Variable": "Algorithmic Transparency",
+          "Dependent_Variable": "Task Performance and OCB"
+        },
+        "Sampling_Frame": "400 remote knowledge workers across US and India tech firms."
+      },
+      {
+        "Research_Question": "Does the introduction of premium platform quality gates systematically displace minority and rural sellers over time?",
+        "Methodology": "Difference-in-Differences (DiD) econometric modeling",
+        "Variables": {
+          "Independent_Variable": "Premium quality badge introduction",
+          "Dependent_Variable": "Supplier exit rates, monthly listings revenue",
+          "Controls": "Listing price, location quality index, reviews"
+        },
+        "Sampling_Frame": "10,000 listings over 36 months using scraped marketplace data."
+      }
+    ],
+    "practitioner_frameworks": [
+      {
+        "Name": "Dynamic Style-Switching Action Research Intervention",
+        "Steps": [
+          "Cycle 1 (Diagnosis): Baseline survey measuring felt autonomy and sprint roadblocks.",
+          "Cycle 2 (Planning): Map manager actions on the 2x2 grid, establishing style-switching triggers.",
+          "Cycle 3 (Action): Run a 6-week trial using Buddy for ideation and Detective dashboards for reviews.",
+          "Cycle 4 (Evaluation): Measure sprint speed, morale, and iterate triggers."
+        ]
+      }
+    ]
+  },
+  "ontology": {
+    "Human_Readable": "Domain -> Subdomain -> Theme -> Concept -> Framework -> Case",
+    "Structure": [
+      {
+        "Domain": "Strategic & Organizational Transformation",
+        "Subdomains": [
+          {
+            "Subdomain": "Capability Development",
+            "Themes": [
+              {
+                "Theme": "Dynamic Capabilities",
+                "Concepts": [
+                  "Design Thinking as a Dynamic Capability"
+                ],
+                "Frameworks": [
+                  "Eight-Element Design Integration Model"
+                ],
+                "Cases": [
+                  "PepsiCo",
+                  "Samsung",
+                  "Apple",
+                  "Intuit",
+                  "McKinsey"
+                ]
+              }
+            ]
+          },
+          {
+            "Subdomain": "IT Project Management",
+            "Themes": [
+              {
+                "Theme": "Agile ISD Execution",
+                "Concepts": [
+                  "Control Ambidexterity"
+                ],
+                "Frameworks": [
+                  "Agile Control Ambidexterity 2x2 Grid"
+                ],
+                "Cases": [
+                  "Google",
+                  "Spotify",
+                  "ING Bank",
+                  "Amazon Software Teams",
+                  "Nokia"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Domain": "Responsible Innovation & Tech Governance",
+        "Subdomains": [
+          {
+            "Subdomain": "Algorithmic Management & HR",
+            "Themes": [
+              {
+                "Theme": "Human-Centric AI Integration",
+                "Concepts": [
+                  "Tool, Proxy, and Ensemble Views of Tech",
+                  "Productivity Paranoia vs. Productivity Theater"
+                ],
+                "Frameworks": [
+                  "Three-Lens Responsible Tech Integration Framework"
+                ],
+                "Cases": [
+                  "IBM",
+                  "Amazon AI Recruiting Tool Failure",
+                  "NYC Local Law 144"
+                ]
+              }
+            ]
+          },
+          {
+            "Subdomain": "Platform Economics & Equity",
+            "Themes": [
+              {
+                "Theme": "Marketplace Design & Inclusivity",
+                "Concepts": [
+                  "Statistical Discrimination & Marketplace Invisibility",
+                  "The Quality Gate/Certification Risk"
+                ],
+                "Frameworks": [
+                  "Platform Design Inclusivity Solution Matrix"
+                ],
+                "Cases": [
+                  "Airbnb Platform Design Options",
+                  "Amazon Black Business Accelerator",
+                  "Fairwork India Ratings"
+                ]
+              }
+            ]
+          },
+          {
+            "Subdomain": "Ecosystem Orchestration",
+            "Themes": [
+              {
+                "Theme": "Grand Challenges under Uncertainty",
+                "Concepts": [
+                  "Innovation Ecosystems & Open Innovation",
+                  "Frugal Experimentation"
+                ],
+                "Frameworks": [
+                  "Three-Phase Ten-Process Ecosystem Orchestration Roadmap"
+                ],
+                "Cases": [
+                  "Sree Chitra Tirunal Institute Low-Cost Heart Valve",
+                  "GoHelp",
+                  "Israel Clean Water",
+                  "Masdar City"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "article_relationships": [
+    {
+      "Source": "MPI-001",
+      "Target": "MPI-003",
+      "Relationship": "Supports",
+      "Rationale": "Focuses on capability and training, underpinning ecosystem learning."
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "MPI-004",
+      "Relationship": "Complements",
+      "Rationale": "Design autonomy matches Landscaper and Buddy project styles."
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "MPI-005",
+      "Relationship": "Extends",
+      "Rationale": "Transposes algorithmic bias analysis from public marketplaces to internal HR."
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "MPI-003",
+      "Relationship": "Supports",
+      "Rationale": "Shows that technology requires an Ensemble View, aligning with ecosystem governance."
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "MPI-005",
+      "Relationship": "Complements",
+      "Rationale": "Underrepresented platform sellers align with ecosystem stakeholders needing access."
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "MPI-001",
+      "Relationship": "Complements",
+      "Rationale": "Balances creative design autonomy with structured IT execution metrics."
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "MPI-002",
+      "Relationship": "Extends",
+      "Rationale": "Evaluates external marketplace discrimination, extending internal HR bias concerns."
+    }
+  ],
+  "retrieval_indexes": {
+    "Topics": {
+      "Design Thinking & Capabilities": [
+        "MPI-001"
+      ],
+      "Algorithmic Management & AI Ethics": [
+        "MPI-002"
+      ],
+      "Ecosystem Innovation & Grand Challenges": [
+        "MPI-003"
+      ],
+      "Agile IT Development & Controls": [
+        "MPI-004"
+      ],
+      "Platform Design & Marketplace Inclusivity": [
+        "MPI-005"
+      ]
+    },
+    "Concepts": {
+      "Design Thinking as a Dynamic Capability": [
+        "MPI-001"
+      ],
+      "Tool View of Technology": [
+        "MPI-002",
+        "MPI-004",
+        "MPI-005"
+      ],
+      "Proxy View of Technology": [
+        "MPI-002"
+      ],
+      "Ensemble View of Technology": [
+        "MPI-002",
+        "MPI-003"
+      ],
+      "Productivity Paranoia": [
+        "MPI-002"
+      ],
+      "Productivity Theater": [
+        "MPI-002"
+      ],
+      "Human Sustainability": [
+        "MPI-002",
+        "MPI-005"
+      ],
+      "Innovation Ecosystems": [
+        "MPI-003",
+        "MPI-005"
+      ],
+      "Open Innovation": [
+        "MPI-003",
+        "MPI-004"
+      ],
+      "Grand Challenges": [
+        "MPI-003"
+      ],
+      "Frugal Experimentation": [
+        "MPI-003"
+      ],
+      "Control Ambidexterity": [
+        "MPI-004"
+      ],
+      "Agile ISD Frameworks": [
+        "MPI-004"
+      ],
+      "Bridges to Nowhere": [
+        "MPI-004"
+      ],
+      "Statistical Discrimination": [
+        "MPI-005"
+      ],
+      "Marketplace Invisibility": [
+        "MPI-005"
+      ],
+      "Quality Gate Certification Risks": [
+        "MPI-005"
+      ],
+      "Same-Group Endorsements": [
+        "MPI-005"
+      ],
+      "Fairness-Aware Recommenders": [
+        "MPI-005"
+      ],
+      "Public Transparency Ratings": [
+        "MPI-005"
+      ]
+    },
+    "Frameworks": {
+      "Eight-Element Design Integration Model": [
+        "MPI-001"
+      ],
+      "Three-Lens Responsible Tech Integration Framework": [
+        "MPI-002"
+      ],
+      "Three-Phase Ten-Process Ecosystem Roadmap": [
+        "MPI-003"
+      ],
+      "Agile Control Ambidexterity 2x2 Grid": [
+        "MPI-004"
+      ],
+      "Platform Design Inclusivity Solution Matrix": [
+        "MPI-005"
+      ]
+    },
+    "Cases": {
+      "PepsiCo": [
+        "MPI-001"
+      ],
+      "Samsung": [
+        "MPI-001",
+        "MPI-003"
+      ],
+      "Apple": [
+        "MPI-001"
+      ],
+      "UberEATS": [
+        "MPI-001"
+      ],
+      "Intuit": [
+        "MPI-001"
+      ],
+      "McKinsey": [
+        "MPI-001"
+      ],
+      "IBM": [
+        "MPI-002"
+      ],
+      "Amazon AI Recruiting Tool": [
+        "MPI-002",
+        "MPI-005"
+      ],
+      "NYC Local Law 144": [
+        "MPI-002"
+      ],
+      "Sree Chitra Tirunal Institute (Heart Valve)": [
+        "MPI-003"
+      ],
+      "GoHelp (DHL & United Nations)": [
+        "MPI-003"
+      ],
+      "Masdar City (UAE)": [
+        "MPI-003"
+      ],
+      "Clean Water Tech Ecosystem (Israel)": [
+        "MPI-003"
+      ],
+      "Google": [
+        "MPI-004"
+      ],
+      "Spotify": [
+        "MPI-004"
+      ],
+      "ING Bank": [
+        "MPI-004"
+      ],
+      "Amazon Software Teams": [
+        "MPI-004"
+      ],
+      "Nokia": [
+        "MPI-004"
+      ],
+      "Airbnb": [
+        "MPI-005"
+      ],
+      "Amazon Black Business Accelerator": [
+        "MPI-005"
+      ],
+      "Fairwork India Ratings": [
+        "MPI-005"
+      ]
+    },
+    "Authors": {
+      "Bindu Kulkarni": [
+        "MPI-001"
+      ],
+      "Renuka Kamath": [
+        "MPI-001"
+      ],
+      "Saurabh Mehta": [
+        "MPI-002"
+      ],
+      "Vidyut Lata Dhir": [
+        "MPI-003"
+      ],
+      "Archita Wagle": [
+        "MPI-003"
+      ],
+      "Jyoti Jagasia": [
+        "MPI-004"
+      ],
+      "Rhea Bhutala": [
+        "MPI-004"
+      ],
+      "Dhruven Zala": [
+        "MPI-005"
+      ]
+    },
+    "Industries": {
+      "Food & Beverage": [
+        "MPI-001"
+      ],
+      "Consumer Electronics": [
+        "MPI-001"
+      ],
+      "Technology & Software": [
+        "MPI-001",
+        "MPI-002",
+        "MPI-004",
+        "MPI-005"
+      ],
+      "Management Consulting": [
+        "MPI-001"
+      ],
+      "Healthcare & Medical Devices": [
+        "MPI-003"
+      ],
+      "Logistics & Disaster Relief": [
+        "MPI-003"
+      ],
+      "Urban Development": [
+        "MPI-003"
+      ],
+      "Water & Clean Tech": [
+        "MPI-003"
+      ],
+      "Financial Services / Banking": [
+        "MPI-004"
+      ],
+      "Aerospace, Defense, Pharma": [
+        "MPI-003",
+        "MPI-004"
+      ],
+      "Digital Marketplaces & Gig Economy": [
+        "MPI-005"
+      ]
+    },
+    "Functions": {
+      "Strategy & Corporate Development": [
+        "MPI-001",
+        "MPI-003",
+        "MPI-004"
+      ],
+      "Marketing & Product Management": [
+        "MPI-001",
+        "MPI-004",
+        "MPI-005"
+      ],
+      "Human Resource Management": [
+        "MPI-002",
+        "MPI-001"
+      ],
+      "Technology & IT Operations": [
+        "MPI-002",
+        "MPI-004"
+      ],
+      "Public Relations & Communications": [
+        "MPI-003",
+        "MPI-005"
+      ],
+      "Legal, Compliance & Audits": [
+        "MPI-002",
+        "MPI-003",
+        "MPI-005"
+      ],
+      "Ecosystem Coordination / Partnerships": [
+        "MPI-003",
+        "MPI-005"
+      ]
+    }
+  },
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "ID": "MPI-001",
+        "Name": "Design Capability: How to Integrate It for Competitive Advantage",
+        "Type": "Article",
+        "Source_Articles": [
+          "MPI-001"
+        ],
+        "Authors": "Bindu Kulkarni, Renuka Kamath",
+        "Year": 2023
+      },
+      {
+        "ID": "MPI-002",
+        "Name": "Algorithm In The Office: Balancing Automation And Employee Growth",
+        "Type": "Article",
+        "Source_Articles": [
+          "MPI-002"
+        ],
+        "Authors": "Saurabh Mehta",
+        "Year": 2026
+      },
+      {
+        "ID": "MPI-003",
+        "Name": "Innovation For Grand Challenges: The Critical Role Of An Ecosystem Leader",
+        "Type": "Article",
+        "Source_Articles": [
+          "MPI-003"
+        ],
+        "Authors": "Vidyut Lata Dhir, Archita Wagle",
+        "Year": 2026
+      },
+      {
+        "ID": "MPI-004",
+        "Name": "Innovation Or Control? IT Development Using Agile Techniques",
+        "Type": "Article",
+        "Source_Articles": [
+          "MPI-004"
+        ],
+        "Authors": "Jyoti Jagasia, Rhea Bhutala",
+        "Year": 2025
+      },
+      {
+        "ID": "MPI-005",
+        "Name": "When Design Shapes Access: Making Digital Marketplaces More Inclusive",
+        "Type": "Article",
+        "Source_Articles": [
+          "MPI-005"
+        ],
+        "Authors": "Dhruven Zala",
+        "Year": 2026
+      }
+    ],
+    "relationships": [
+      {
+        "Source": "MPI-001",
+        "Target": "MPI-004",
+        "Type": "COMPLEMENTS"
+      },
+      {
+        "Source": "MPI-002",
+        "Target": "MPI-005",
+        "Type": "EXTENDS"
+      },
+      {
+        "Source": "MPI-002",
+        "Target": "MPI-003",
+        "Type": "SUPPORTS"
+      },
+      {
+        "Source": "MPI-003",
+        "Target": "MPI-005",
+        "Type": "COMPLEMENTS"
+      },
+      {
+        "Source": "MPI-004",
+        "Target": "MPI-001",
+        "Type": "COMPLEMENTS"
+      },
+      {
+        "Source": "CON-DESIGN-CAP",
+        "Target": "CON-CONTROL-AMB",
+        "Type": "ENHANCES"
+      },
+      {
+        "Source": "CON-TOOL-VIEW",
+        "Target": "CON-PROD-PARANOIA",
+        "Type": "TRIGGERS"
+      },
+      {
+        "Source": "CON-PROD-PARANOIA",
+        "Target": "CON-PROD-THEATER",
+        "Type": "CREATES"
+      },
+      {
+        "Source": "CON-TOOL-VIEW",
+        "Target": "CON-STAT-DISCRIM",
+        "Type": "AMPLIFIES"
+      },
+      {
+        "Source": "CON-QUALITY-GATE",
+        "Target": "CON-STAT-DISCRIM",
+        "Type": "EXCLUDES"
+      },
+      {
+        "Source": "CON-FRUGAL-EXP",
+        "Target": "CON-QUALITY-GATE",
+        "Type": "MITIGATES"
+      },
+      {
+        "Source": "CON-PROXY-VIEW",
+        "Target": "CON-CONTROL-AMB",
+        "Type": "INFLUENCES"
+      },
+      {
+        "Source": "CON-ENSEMBLE-VIEW",
+        "Target": "CON-ECOSYSTEM",
+        "Type": "SHAPES"
+      }
+    ]
+  }
+}

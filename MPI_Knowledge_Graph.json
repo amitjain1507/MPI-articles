@@ -1,0 +1,901 @@
+{
+  "nodes": [
+    {
+      "ID": "MPI-001",
+      "Name": "Design Capability: How to Integrate It for Competitive Advantage",
+      "Type": "Article",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Bindu Kulkarni, Renuka Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "MPI-002",
+      "Name": "Algorithm In The Office: Balancing Automation And Employee Growth",
+      "Type": "Article",
+      "Source_Articles": [
+        "MPI-002"
+      ],
+      "Authors": "Saurabh Mehta",
+      "Year": 2026
+    },
+    {
+      "ID": "MPI-003",
+      "Name": "Innovation For Grand Challenges: The Critical Role Of An Ecosystem Leader",
+      "Type": "Article",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Vidyut Lata Dhir, Archita Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "MPI-004",
+      "Name": "Innovation Or Control? IT Development Using Agile Techniques",
+      "Type": "Article",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jyoti Jagasia, Rhea Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "MPI-005",
+      "Name": "When Design Shapes Access: Making Digital Marketplaces More Inclusive",
+      "Type": "Article",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Dhruven Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "DOM-STRAT",
+      "Name": "Strategic Management",
+      "Type": "Domain",
+      "Source_Articles": [
+        "MPI-001",
+        "MPI-003",
+        "MPI-004"
+      ],
+      "Authors": "Kulkarni, Kamath, Dhir, Wagle, Jagasia, Bhutala",
+      "Year": 2023
+    },
+    {
+      "ID": "DOM-IS",
+      "Name": "Information Systems Management",
+      "Type": "Domain",
+      "Source_Articles": [
+        "MPI-004",
+        "MPI-005"
+      ],
+      "Authors": "Jagasia, Bhutala, Zala",
+      "Year": 2025
+    },
+    {
+      "ID": "DOM-HR",
+      "Name": "Human Resource Management",
+      "Type": "Domain",
+      "Source_Articles": [
+        "MPI-002",
+        "MPI-001"
+      ],
+      "Authors": "Mehta, Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "DOM-OPS",
+      "Name": "Technology and Operations Management",
+      "Type": "Domain",
+      "Source_Articles": [
+        "MPI-003",
+        "MPI-004"
+      ],
+      "Authors": "Dhir, Wagle, Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "DOM-PLAT",
+      "Name": "Platform Economics",
+      "Type": "Domain",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "TH-WISE",
+      "Name": "Wise Innovation",
+      "Type": "Theme",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "TH-RESP",
+      "Name": "Responsible Innovation",
+      "Type": "Theme",
+      "Source_Articles": [
+        "MPI-002",
+        "MPI-003",
+        "MPI-005"
+      ],
+      "Authors": "Mehta, Dhir, Wagle, Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "TH-OPEX",
+      "Name": "Operational Excellence",
+      "Type": "Theme",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "CON-DESIGN-CAP",
+      "Name": "Design Thinking as a Dynamic Capability",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "CON-TOOL-VIEW",
+      "Name": "Tool View of Technology",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-002",
+        "MPI-004",
+        "MPI-005"
+      ],
+      "Authors": "Mehta, Jagasia, Zala",
+      "Year": 2025
+    },
+    {
+      "ID": "CON-PROXY-VIEW",
+      "Name": "Proxy View of Technology",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-002"
+      ],
+      "Authors": "Mehta",
+      "Year": 2026
+    },
+    {
+      "ID": "CON-ENSEMBLE-VIEW",
+      "Name": "Ensemble View of Technology",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-002",
+        "MPI-003"
+      ],
+      "Authors": "Mehta, Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "CON-PROD-PARANOIA",
+      "Name": "Productivity Paranoia vs. Productivity Theater",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-002"
+      ],
+      "Authors": "Mehta",
+      "Year": 2026
+    },
+    {
+      "ID": "CON-ECOSYSTEM",
+      "Name": "Innovation Ecosystems & Open Innovation",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "CON-FRUGAL-EXP",
+      "Name": "Frugal Experimentation",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "CON-CONTROL-AMB",
+      "Name": "Control Ambidexterity",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "CON-STAT-DISCRIM",
+      "Name": "Statistical Discrimination & Marketplace Invisibility",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "CON-QUALITY-GATE",
+      "Name": "The Quality Gate/Certification Risk",
+      "Type": "Concept",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "FW-DESIGN-EIGHT",
+      "Name": "Eight-Element Design Integration Model",
+      "Type": "Framework",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "FW-TECH-THREE",
+      "Name": "Three-Lens Responsible Tech Integration Framework",
+      "Type": "Framework",
+      "Source_Articles": [
+        "MPI-002"
+      ],
+      "Authors": "Mehta",
+      "Year": 2026
+    },
+    {
+      "ID": "FW-ECO-ROADMAP",
+      "Name": "Three-Phase Ten-Process Ecosystem Orchestration Roadmap",
+      "Type": "Framework",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "FW-AGILE-AMB",
+      "Name": "Agile Control Ambidexterity 2x2 Grid",
+      "Type": "Framework",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "FW-PLAT-MATRIX",
+      "Name": "Platform Design Inclusivity Solution Matrix",
+      "Type": "Framework",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "PROP-1",
+      "Name": "Design Integration as a Dynamic Capability",
+      "Type": "Proposition",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "PROP-2",
+      "Name": "The Multi-Lens Imperative for Responsible Tech",
+      "Type": "Proposition",
+      "Source_Articles": [
+        "MPI-002"
+      ],
+      "Authors": "Mehta",
+      "Year": 2026
+    },
+    {
+      "ID": "PROP-3",
+      "Name": "Dual-Layer Governance for Grand Challenges",
+      "Type": "Proposition",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "PROP-4",
+      "Name": "Control Ambidexterity for Agile Project Success",
+      "Type": "Proposition",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "PROP-5",
+      "Name": "Platform Design Non-Neutrality and Inclusivity",
+      "Type": "Proposition",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-PEPSI",
+      "Name": "PepsiCo Design Integration",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "CASE-SAMSUNG",
+      "Name": "Samsung TV Design Transformation",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "CASE-APPLE",
+      "Name": "Apple Design Failures and Successes",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "CASE-UBER",
+      "Name": "UberEATS Walkabout Program",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "CASE-INTUIT",
+      "Name": "Intuit Innovation Catalysts",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "CASE-MCKINSEY",
+      "Name": "McKinsey PDNet and Innovation Competition",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-001"
+      ],
+      "Authors": "Kulkarni, Kamath",
+      "Year": 2023
+    },
+    {
+      "ID": "CASE-IBM",
+      "Name": "IBM Back-Office AI HR Automation",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-002"
+      ],
+      "Authors": "Mehta",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-AMAZON-HR",
+      "Name": "Amazon Biased AI Recruiting Tool Failure",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-002"
+      ],
+      "Authors": "Mehta",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-NYC-LL144",
+      "Name": "NYC Local Law 144 AI Bias Audits",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-002"
+      ],
+      "Authors": "Mehta",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-SCTI",
+      "Name": "Sree Chitra Tirunal Institute Low-Cost Heart Valve",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-GOHELP",
+      "Name": "GoHelp (DHL and United Nations Disaster Logistics)",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-MASDAR",
+      "Name": "Masdar City UAE Eco-City Dream Stagnation",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-ISRAEL-WATER",
+      "Name": "Israeli Clean Water and Desalination Ecosystem",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-003"
+      ],
+      "Authors": "Dhir, Wagle",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-GOOGLE",
+      "Name": "Google 20 Percent Time Autonomy Policy",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "CASE-SPOTIFY",
+      "Name": "Spotify Autonomous Squads and Tribes",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "CASE-ING",
+      "Name": "ING Agile Banking Transformation",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "CASE-AMAZON-ISD",
+      "Name": "Amazon Software Teams Detective Metrics",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "CASE-NOKIA",
+      "Name": "Nokia Mobile Phones Hierarchical Commander Failure",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-004"
+      ],
+      "Authors": "Jagasia, Bhutala",
+      "Year": 2025
+    },
+    {
+      "ID": "CASE-AIRBNB",
+      "Name": "Airbnb Platform Design Options (Superhost, Plus, Instant Book)",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-AMAZON-BBA",
+      "Name": "Amazon Black Business Accelerator Inclusivity Program",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Zala",
+      "Year": 2026
+    },
+    {
+      "ID": "CASE-FAIRWORK",
+      "Name": "Fairwork India Ratings Platform Accountability Ratings",
+      "Type": "Case",
+      "Source_Articles": [
+        "MPI-005"
+      ],
+      "Authors": "Zala",
+      "Year": 2026
+    }
+  ],
+  "relationships": [
+    {
+      "Source": "MPI-001",
+      "Target": "DOM-STRAT",
+      "Type": "BELONGS_TO_DOMAIN"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "DOM-HR",
+      "Type": "BELONGS_TO_DOMAIN"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "DOM-STRAT",
+      "Type": "BELONGS_TO_DOMAIN"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "DOM-OPS",
+      "Type": "BELONGS_TO_DOMAIN"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "DOM-IS",
+      "Type": "BELONGS_TO_DOMAIN"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "DOM-OPS",
+      "Type": "BELONGS_TO_DOMAIN"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "DOM-IS",
+      "Type": "BELONGS_TO_DOMAIN"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "DOM-PLAT",
+      "Type": "BELONGS_TO_DOMAIN"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "TH-WISE",
+      "Type": "BELONGS_TO_THEME"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "TH-RESP",
+      "Type": "BELONGS_TO_THEME"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "TH-RESP",
+      "Type": "BELONGS_TO_THEME"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "TH-OPEX",
+      "Type": "BELONGS_TO_THEME"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "TH-RESP",
+      "Type": "BELONGS_TO_THEME"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "CON-DESIGN-CAP",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "CON-TOOL-VIEW",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "CON-PROXY-VIEW",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "CON-ENSEMBLE-VIEW",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "CON-PROD-PARANOIA",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "CON-ECOSYSTEM",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "CON-FRUGAL-EXP",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "CON-CONTROL-AMB",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "CON-TOOL-VIEW",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "CON-STAT-DISCRIM",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "CON-QUALITY-GATE",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "CON-TOOL-VIEW",
+      "Type": "SHARES_CONCEPT"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "FW-DESIGN-EIGHT",
+      "Type": "USES_FRAMEWORK"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "FW-TECH-THREE",
+      "Type": "USES_FRAMEWORK"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "FW-ECO-ROADMAP",
+      "Type": "USES_FRAMEWORK"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "FW-AGILE-AMB",
+      "Type": "USES_FRAMEWORK"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "FW-PLAT-MATRIX",
+      "Type": "USES_FRAMEWORK"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "PROP-1",
+      "Type": "SUPPORTS"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "PROP-2",
+      "Type": "SUPPORTS"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "PROP-3",
+      "Type": "SUPPORTS"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "PROP-4",
+      "Type": "SUPPORTS"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "PROP-5",
+      "Type": "SUPPORTS"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "CASE-PEPSI",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "CASE-SAMSUNG",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "CASE-APPLE",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "CASE-UBER",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "CASE-INTUIT",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "CASE-MCKINSEY",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "CASE-IBM",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "CASE-AMAZON-HR",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "CASE-NYC-LL144",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "CASE-SCTI",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "CASE-GOHELP",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "CASE-MASDAR",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "CASE-ISRAEL-WATER",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "CASE-GOOGLE",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "CASE-SPOTIFY",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "CASE-ING",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "CASE-AMAZON-ISD",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "CASE-NOKIA",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "CASE-AIRBNB",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "CASE-AMAZON-BBA",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-005",
+      "Target": "CASE-FAIRWORK",
+      "Type": "USES_CASE"
+    },
+    {
+      "Source": "MPI-001",
+      "Target": "MPI-004",
+      "Type": "COMPLEMENTS"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "MPI-005",
+      "Type": "EXTENDS"
+    },
+    {
+      "Source": "MPI-002",
+      "Target": "MPI-003",
+      "Type": "SUPPORTS"
+    },
+    {
+      "Source": "MPI-003",
+      "Target": "MPI-005",
+      "Type": "COMPLEMENTS"
+    },
+    {
+      "Source": "MPI-004",
+      "Target": "CASE-NOKIA",
+      "Type": "CONTRADICTS"
+    },
+    {
+      "Source": "CON-DESIGN-CAP",
+      "Target": "CON-CONTROL-AMB",
+      "Type": "ENHANCES"
+    },
+    {
+      "Source": "CON-TOOL-VIEW",
+      "Target": "CON-PROD-PARANOIA",
+      "Type": "TRIGGERS"
+    },
+    {
+      "Source": "CON-PROD-PARANOIA",
+      "Target": "CON-PROD-THEATER",
+      "Type": "CREATES"
+    },
+    {
+      "Source": "CON-TOOL-VIEW",
+      "Target": "CON-STAT-DISCRIM",
+      "Type": "AMPLIFIES"
+    },
+    {
+      "Source": "CON-QUALITY-GATE",
+      "Target": "CON-STAT-DISCRIM",
+      "Type": "EXCLUDES"
+    },
+    {
+      "Source": "CON-FRUGAL-EXP",
+      "Target": "CON-QUALITY-GATE",
+      "Type": "MITIGATES"
+    },
+    {
+      "Source": "CON-PROXY-VIEW",
+      "Target": "CON-CONTROL-AMB",
+      "Type": "INFLUENCES"
+    },
+    {
+      "Source": "CON-ENSEMBLE-VIEW",
+      "Target": "CON-ECOSYSTEM",
+      "Type": "SHAPES"
+    }
+  ]
+}
